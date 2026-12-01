@@ -18,8 +18,4 @@ python -m streamlit run dashboard.py
 ```
 
 ## Pubblicazione online (Streamlit Community Cloud, gratuito)
-1. Carica questa cartella in un repository GitHub pubblico (es. `nas200-mrp`).
-2. Vai su https://share.streamlit.io e accedi con GitHub.
-3. "Create app" -> "Deploy a public app from GitHub".
-4. Repository: `<tuo-utente>/nas200-mrp` - Branch: `main` - Main file path: `src/dashboard.py`.
-5. "Deploy": dopo qualche minuto l'app è raggiungibile a un indirizzo del tipo `https://<nome>.streamlit.app`.
+`https://nas200mrp.streamlit.app/`
