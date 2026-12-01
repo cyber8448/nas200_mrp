@@ -17,5 +17,5 @@ cd src
 python -m streamlit run dashboard.py
 ```
 
-## Pubblicazione online (Streamlit Community Cloud, gratuito)
+## Pubblicazione online (Streamlit Community Cloud)
 `https://nas200mrp.streamlit.app/`
