@@ -1,0 +1,198 @@
+{
+  "NAS-200": {
+    "nome": "NAS desktop SOHO a 4 baie NAS-200",
+    "livello": 0,
+    "tipo": "prodotto",
+    "lead_time": 1,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 180,
+    "periodo_poq": null,
+    "giacenza_iniziale": 105,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {},
+    "fabbisogno_lordo": {
+      "1": 40,
+      "2": 80,
+      "3": 55,
+      "4": 30,
+      "5": 70,
+      "6": 45,
+      "7": 85,
+      "8": 60
+    }
+  },
+  "MOD-LOGICO": {
+    "nome": "Modulo logico assemblato",
+    "livello": 1,
+    "tipo": "prodotto",
+    "lead_time": 1,
+    "regola_lotto": "L4L",
+    "lotto_foq": null,
+    "periodo_poq": null,
+    "giacenza_iniziale": 190,
+    "scorta_sicurezza": 0,
+    "arrivi_programmati": {}
+  },
+  "GRP-CHASSIS": {
+    "nome": "Gruppo chassis e baie",
+    "livello": 1,
+    "tipo": "prodotto",
+    "lead_time": 1,
+    "regola_lotto": "POQ",
+    "lotto_foq": null,
+    "periodo_poq": 3,
+    "giacenza_iniziale": 200,
+    "scorta_sicurezza": 0,
+    "arrivi_programmati": {}
+  },
+  "PSU-150W": {
+    "nome": "Alimentatore 150 W",
+    "livello": 1,
+    "tipo": "acquistato",
+    "lead_time": 2,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 150,
+    "periodo_poq": null,
+    "giacenza_iniziale": 100,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {
+      "2": 80
+    }
+  },
+  "HDD-4TB": {
+    "nome": "Disco rigido NAS 4 TB",
+    "livello": 1,
+    "tipo": "acquistato",
+    "lead_time": 3,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 500,
+    "periodo_poq": null,
+    "giacenza_iniziale": 300,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {
+      "3": 300
+    }
+  },
+  "KIT-IMBALLO": {
+    "nome": "Kit imballo e manuale",
+    "livello": 1,
+    "tipo": "acquistato",
+    "lead_time": 1,
+    "regola_lotto": "L4L",
+    "lotto_foq": null,
+    "periodo_poq": null,
+    "giacenza_iniziale": 230,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  },
+  "SCHEDA-MAIN": {
+    "nome": "Scheda madre assemblata",
+    "livello": 2,
+    "tipo": "prodotto",
+    "lead_time": 2,
+    "regola_lotto": "L4L",
+    "lotto_foq": null,
+    "periodo_poq": null,
+    "giacenza_iniziale": 120,
+    "scorta_sicurezza": 0,
+    "arrivi_programmati": {}
+  },
+  "RAM-DDR4": {
+    "nome": "Modulo RAM DDR4 2 GB",
+    "livello": 2,
+    "tipo": "acquistato",
+    "lead_time": 2,
+    "regola_lotto": "POQ",
+    "lotto_foq": null,
+    "periodo_poq": 3,
+    "giacenza_iniziale": 400,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  },
+  "CAVI-SATA": {
+    "nome": "Set cavi SATA e alimentazione",
+    "livello": 2,
+    "tipo": "acquistato",
+    "lead_time": 1,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 800,
+    "periodo_poq": null,
+    "giacenza_iniziale": 600,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  },
+  "TELAIO": {
+    "nome": "Telaio con guide baie",
+    "livello": 2,
+    "tipo": "prodotto",
+    "lead_time": 1,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 120,
+    "periodo_poq": null,
+    "giacenza_iniziale": 150,
+    "scorta_sicurezza": 0,
+    "arrivi_programmati": {}
+  },
+  "FAN-120": {
+    "nome": "Ventola 120 mm",
+    "livello": 2,
+    "tipo": "acquistato",
+    "lead_time": 1,
+    "regola_lotto": "L4L",
+    "lotto_foq": null,
+    "periodo_poq": null,
+    "giacenza_iniziale": 200,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  },
+  "CPU-ARM": {
+    "nome": "Processore ARM quad-core",
+    "livello": 3,
+    "tipo": "acquistato",
+    "lead_time": 3,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 200,
+    "periodo_poq": null,
+    "giacenza_iniziale": 60,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {
+      "4": 150
+    }
+  },
+  "PCB-NAS": {
+    "nome": "Circuito stampato PCB",
+    "livello": 3,
+    "tipo": "acquistato",
+    "lead_time": 2,
+    "regola_lotto": "POQ",
+    "lotto_foq": null,
+    "periodo_poq": 3,
+    "giacenza_iniziale": 160,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  },
+  "LAMIERA": {
+    "nome": "Lamiera d'acciaio sagomata",
+    "livello": 3,
+    "tipo": "acquistato",
+    "lead_time": 2,
+    "regola_lotto": "FOQ",
+    "lotto_foq": 300,
+    "periodo_poq": null,
+    "giacenza_iniziale": 400,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  },
+  "VASSOIO": {
+    "nome": "Vassoio estraibile baia",
+    "livello": 3,
+    "tipo": "acquistato",
+    "lead_time": 2,
+    "regola_lotto": "L4L",
+    "lotto_foq": null,
+    "periodo_poq": null,
+    "giacenza_iniziale": 600,
+    "scorta_sicurezza": 25,
+    "arrivi_programmati": {}
+  }
+}

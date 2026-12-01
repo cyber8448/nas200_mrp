@@ -1,0 +1,77 @@
+[
+ {
+  "padre": "NAS-200",
+  "figlio": "MOD-LOGICO",
+  "coefficiente": 1
+ },
+ {
+  "padre": "NAS-200",
+  "figlio": "GRP-CHASSIS",
+  "coefficiente": 1
+ },
+ {
+  "padre": "NAS-200",
+  "figlio": "PSU-150W",
+  "coefficiente": 1
+ },
+ {
+  "padre": "NAS-200",
+  "figlio": "HDD-4TB",
+  "coefficiente": 4
+ },
+ {
+  "padre": "NAS-200",
+  "figlio": "KIT-IMBALLO",
+  "coefficiente": 1
+ },
+ {
+  "padre": "MOD-LOGICO",
+  "figlio": "SCHEDA-MAIN",
+  "coefficiente": 1
+ },
+ {
+  "padre": "MOD-LOGICO",
+  "figlio": "RAM-DDR4",
+  "coefficiente": 2
+ },
+ {
+  "padre": "MOD-LOGICO",
+  "figlio": "CAVI-SATA",
+  "coefficiente": 4
+ },
+ {
+  "padre": "GRP-CHASSIS",
+  "figlio": "TELAIO",
+  "coefficiente": 1
+ },
+ {
+  "padre": "GRP-CHASSIS",
+  "figlio": "FAN-120",
+  "coefficiente": 1
+ },
+ {
+  "padre": "GRP-CHASSIS",
+  "figlio": "CAVI-SATA",
+  "coefficiente": 2
+ },
+ {
+  "padre": "SCHEDA-MAIN",
+  "figlio": "CPU-ARM",
+  "coefficiente": 1
+ },
+ {
+  "padre": "SCHEDA-MAIN",
+  "figlio": "PCB-NAS",
+  "coefficiente": 1
+ },
+ {
+  "padre": "TELAIO",
+  "figlio": "LAMIERA",
+  "coefficiente": 1.5
+ },
+ {
+  "padre": "TELAIO",
+  "figlio": "VASSOIO",
+  "coefficiente": 4
+ }
+]
